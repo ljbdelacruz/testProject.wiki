@@ -1,1 +1,10 @@
-Welcome to the testProject wiki!
+# Components:
+* QR Scanner Functionality 
+
+
+# Helpers
+* Realm 
+* CoreData
+* UserDefaults
+
+
