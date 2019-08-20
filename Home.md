@@ -8,3 +8,6 @@
 * UserDefaults
 
 
+# Dependencies
+https://cocoapods.org/pods/Charts
+
