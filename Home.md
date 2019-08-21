@@ -18,3 +18,7 @@ https://cocoapods.org/pods/Charts
 
 # Tess data for tesseract train data
 https://github.com/tesseract-ocr/tessdata/blob/master/eng.traineddata
+
+# Passport scanning 
+https://anyline.com/products/scan-mrz-of-travel-documents/#pricing
+
